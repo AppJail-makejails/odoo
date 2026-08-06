@@ -6,7 +6,7 @@ set -e
 
 create_user
 
-chown -R noroot:noroot /data
+change_owner /data
 
 python_version=`printf "%s" "${PYVER}" | sed -Ee 's/([0-9])([0-9]+)/\1.\2/'`
 python_cmd="/usr/local/bin/python${python_version}"
