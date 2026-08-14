@@ -16,7 +16,7 @@ LABEL org.opencontainers.image.title="Odoo" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U py${PYVER}-odoo${ODOOVER} bash; \
+    pkg install py${PYVER}-odoo${ODOOVER} bash; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
