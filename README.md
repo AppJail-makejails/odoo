@@ -337,4 +337,12 @@ build:
         PYVER: "312"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
+    - tag: 15.1-19
+      containerfile: Containerfile
+      args:
+        FREEBSD_RELEASE: "15.1"
+        ODOOVER: "19"
+        PYVER: "312"
+        NO_PKGCLEAN: "1"
+      cache_dirs: ["pkgcache0:/var/cache/pkg"]
 ```
