@@ -304,43 +304,43 @@ appjail-director up
 ```yaml
 build:
   variants:
-    - tag: 15.1
+    - tag: 15.2
       containerfile: Containerfile
       aliases: ["latest"]
       default: true
       args:
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         PYVER: "312"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-16
+    - tag: 15.2-16
       containerfile: Containerfile
       args:
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         ODOOVER: "16"
         PYVER: "312"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-17
+    - tag: 15.2-17
       containerfile: Containerfile
       args:
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         ODOOVER: "17"
         PYVER: "312"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-18
+    - tag: 15.2-18
       containerfile: Containerfile
       args:
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         ODOOVER: "18"
         PYVER: "312"
         NO_PKGCLEAN: "1"
       cache_dirs: ["pkgcache0:/var/cache/pkg"]
-    - tag: 15.1-19
+    - tag: 15.2-19
       containerfile: Containerfile
       args:
-        FREEBSD_RELEASE: "15.1"
+        FREEBSD_RELEASE: "15.2"
         ODOOVER: "19"
         PYVER: "312"
         NO_PKGCLEAN: "1"
